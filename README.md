@@ -1,16 +1,38 @@
-## Hi there 👋
+# Sihem Gherissi
 
-<!--
-**ghsihem228-ship-it/ghsihem228-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mathematics & Computer Science | Master's in Functional Analysis | Algeria**
 
-Here are some ideas to get you started:
+I build software at the intersection of mathematics and computer science—turning theoretical concepts into libraries, visualizers, and systems built from the ground up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://sihem-math-dev.netlify.app/) | [Email](mailto:ghsihem228@gmail.com)
+
+## Featured Projects
+
+| Project | Description | Tech |
+| :--- | :--- | :--- |
+| **mathbridge** | Math library for functional analysis and Fourier tools, published on PyPI as `sihem-mathbridge` | Python |
+| **MiniOS** | Minimal operating system kernel featuring paging, processes, syscalls, filesystems, and networking | C, x86, QEMU |
+| **NumLab** | Numerical methods visualizer covering ODE solvers, Fourier lab, and the 1D heat equation | FastAPI, NumPy, React |
+| **MiniLearn** | Core machine learning algorithms implemented from scratch | Python, NumPy |
+| **SIMEX** | Educational Proof-of-Work blockchain with block explorer and wallet | FastAPI, Next.js, TypeScript |
+
+```bash
+pip install sihem-mathbridge
+```
+
+## Tech Stack
+
+`Python` · `C` · `TypeScript` · `React` · `Next.js` · `FastAPI` · `NumPy` · `Linux` · `LaTeX`
+
+## Mathematical Interests
+
+Functional analysis · Partial differential equations (PDEs) · Fourier analysis · Numerical methods · Differential geometry
+
+## Current Focus
+
+- **FuncLab:** An interactive lab for Hilbert spaces, operators, convergence, and spectra
+- **mathbridge:** Expanding modules for convergence, PDEs, and differential geometry
+
+## Languages
+
+Arabic · French · English
